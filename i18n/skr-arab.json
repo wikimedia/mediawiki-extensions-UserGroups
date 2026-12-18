@@ -1,0 +1,23 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"usergroups": "ورتکار گروہ انتظام",
+	"usergroups-desc": "ایں بارے ودھ باریک قابو ݙیندے جو کہڑے ورتکار حقوق کہڑے ورتکار گروہاں نال درج تھی سڳدن",
+	"usergroupnameexists-error": "تساں ایں ناں نال نواں ورتکار گروہ کائنی بݨا سڳدے کیوں جو ایہ پہلے ای موجود ہے۔",
+	"usergroups-editgroup-delete": "ایں ورتکار گروہ کوں مٹاؤ <span class=\"important\" style=\"color:red\">(<strong>تنبیہ</strong>: ایہ ناقابل واپسی ہے۔ ایں کلاس کوں ولا بݨاوݨ واسطے، تہاکوں [[Special:UserGroups/new|ہک نویں بݨاوݨی پوسے]]۔)</span>",
+	"usergroups-editgroup-desc": "تلے ڈراپ ڈاؤن توں ہک ورتکار گروہ چݨو، یا \"create new...\" اختیار نال اپݨا بݨاؤ۔",
+	"usergroups-editgroup-revoke": "ایں ورتکار گروہ کوں اجازتاں ݙیوݨ دی بجائے واپس گھنݨ تے مقرر کرو",
+	"usergroups-log-name": "ورتکار گروہ لاگ",
+	"usergroups-log-header": "ایہ لاگ ہر ورتکار گروہ دے ورتکار حقوق وچ تبدیلیاں ریکارڈ کریندے۔",
+	"action-modifygroups": "ورتکار گروہ تبدیل کرو",
+	"invalidusergroupname-title": "غلط ورتکار گروہ ناں",
+	"invalidusergroupname-error": "اوہ ناں جیہڑا تساں اپݨے نویں ورتکار گروہ واسطے درج کیتا ہے غلط ہے۔[[Special:UserGroups|واپس]]۔",
+	"nosuchusergroup": "\"$1\" ناں دا کوئی ورتکار گروہ کائنی ملیا۔ کیا تساں شاید ایں نویں ورتکار گروہ کوں [[Special:UserGroups/new|بݨاوݨ]] چاہندے ہاوے؟",
+	"right-modifygroups": "ورتکار گروہ بݨاؤ، تبدیل کرو تے مٹاؤ",
+	"logentry-usergroups-create": "$1 {{GENDER:$2|بݨایا}} نواں $7 ورتکار گروہ \"$4\" جیندے وچ ہے: $5",
+	"logentry-usergroups-delete": "$1 {{GENDER:$2|مٹایا}} ورتکار گروہ \"$4\"۔",
+	"logentry-usergroups-modify": "$1 {{GENDER:$2|تبدیل کیتا}} ورتکار گروہ \"$4\"۔ $7 شامل کیتا $5؛ ہٹایا $6"
+}
